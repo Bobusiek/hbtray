@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Headphone Battery
+Comment=Headphone battery level in the system tray
+Exec=@BINDIR@/hbtray
+Icon=audio-headphones
+X-KDE-autostart-phase=2
+NoDisplay=true
